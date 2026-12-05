@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T21:32:12.524572+00:00",
-  "count": 23,
-  "newCount": 17,
+  "generatedAt": "2026-12-05T21:21:23.576091+00:00",
+  "count": 24,
+  "newCount": 15,
   "freshDays": 3,
   "droppedDirty": 0,
   "droppedIgnored": 0,
@@ -12,7 +12,7 @@
       "status": "ok",
       "successfulRuns": 2,
       "failedRuns": 0,
-      "count": 390,
+      "count": 389,
       "errors": null
     },
     "vansky": {
@@ -26,12 +26,12 @@
   "queries": [
     {
       "label": "Burnaby 2br",
-      "count": 20,
+      "count": 21,
       "droppedDirty": 0,
       "sourceStatus": {
         "vanpeople": {
           "status": "ok",
-          "count": 207
+          "count": 206
         },
         "vansky": {
           "status": "ok",
@@ -57,35 +57,6 @@
   ],
   "errors": null,
   "items": [
-    {
-      "id": "tel:6043690773",
-      "new": true,
-      "title": "本拿比Edmonds平地1楼2房1卫",
-      "price": 1400,
-      "floor": "above",
-      "floorLabel": "✅地上",
-      "area": "本拿比",
-      "tel": "604-369-0773",
-      "tel2": "",
-      "name": "lilywang",
-      "email": "lilywangbcbeauty@gmail.com",
-      "wechat": "",
-      "date": "2026-12-02",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 2,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3518366.html",
-        "https://c.vanpeople.com/zufang/item-3511771.html",
-        "https://c.vanpeople.com/zufang/item-3509949.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br",
-        "Coquitlam 2br"
-      ],
-      "priceReturn": null
-    },
     {
       "id": "tel:6048792837",
       "new": true,
@@ -132,32 +103,6 @@
       "reposts": 1,
       "links": [
         "https://c.vanpeople.com/zufang/item-3016479.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br"
-      ],
-      "priceReturn": null
-    },
-    {
-      "id": "tel:7788895306",
-      "new": true,
-      "title": "南本拿比獨立屋1樓2房單位出租",
-      "price": 1850,
-      "floor": "above",
-      "floorLabel": "✅地上",
-      "area": "本拿比",
-      "tel": "778-889-5306",
-      "tel2": "",
-      "name": "張生",
-      "email": "",
-      "wechat": "",
-      "date": "2026-12-02",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3485224.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -256,12 +201,14 @@
       "name": "房东",
       "email": "hui295259@gmail.com",
       "wechat": "",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "available": "",
       "lease": "",
       "src": "vanpeople",
-      "reposts": 13,
+      "reposts": 14,
       "links": [
+        "https://c.vanpeople.com/zufang/item-3519088.html",
+        "https://c.vanpeople.com/zufang/item-3517600.html",
         "https://c.vanpeople.com/zufang/item-3518859.html",
         "https://c.vanpeople.com/zufang/item-3517403.html",
         "https://c.vanpeople.com/zufang/item-3518603.html",
@@ -273,8 +220,33 @@
         "https://c.vanpeople.com/zufang/item-3517962.html",
         "https://c.vanpeople.com/zufang/item-3516454.html",
         "https://c.vanpeople.com/zufang/item-3517771.html",
-        "https://c.vanpeople.com/zufang/item-3516273.html",
-        "https://c.vanpeople.com/zufang/item-3517600.html"
+        "https://c.vanpeople.com/zufang/item-3516273.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
+    {
+      "id": "tel:7783873316",
+      "new": true,
+      "title": "北Bnurnaby，近SFU 二房或一房出租，地上独立出入",
+      "price": 2000,
+      "floor": "above",
+      "floorLabel": "✅地上",
+      "area": "Burnaby Heights",
+      "tel": "778-387-3316",
+      "tel2": "",
+      "name": "Zhang",
+      "email": "",
+      "wechat": "hakushu_jap",
+      "date": "2026-12-05",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3517664.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -308,6 +280,33 @@
       "priceReturn": null
     },
     {
+      "id": "tel:2369654489",
+      "new": true,
+      "title": "北bby两室一厅独立出入（宠物友好）",
+      "price": 1550,
+      "floor": "unknown",
+      "floorLabel": "❓未注明",
+      "area": "本拿比",
+      "tel": "236-965-4489",
+      "tel2": "",
+      "name": "kevin",
+      "email": "",
+      "wechat": "yuyangp518",
+      "date": "2026-12-05",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 2,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3504367.html",
+        "https://c.vanpeople.com/zufang/item-3502301.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
+    {
       "id": "tel:6725158118",
       "new": true,
       "title": "近Burquitlam.Como Lake湖邊 HOUSE,兩房二廳一衛出租",
@@ -327,58 +326,6 @@
       "reposts": 1,
       "links": [
         "https://c.vanpeople.com/zufang/item-3511283.html"
-      ],
-      "matchedQueries": [
-        "Coquitlam 2br"
-      ],
-      "priceReturn": null
-    },
-    {
-      "id": "tel:7788810559",
-      "new": true,
-      "title": "近METROTOWN独立屋两室两厅一卫",
-      "price": 1600,
-      "floor": "unknown",
-      "floorLabel": "❓未注明",
-      "area": "South Slope",
-      "tel": "778-881-0559",
-      "tel2": "",
-      "name": "henry",
-      "email": "13356670575@sina.com",
-      "wechat": "",
-      "date": "2026-12-02",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3505124.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br"
-      ],
-      "priceReturn": null
-    },
-    {
-      "id": "tel:6042826209",
-      "new": true,
-      "title": "高贵林中心 平层2室1厅（带家具） 出租",
-      "price": 1600,
-      "floor": "unknown",
-      "floorLabel": "❓未注明",
-      "area": "Scott Creek",
-      "tel": "604-282-6209",
-      "tel2": "",
-      "name": "Wang",
-      "email": "kellywangke@hotmail.com",
-      "wechat": "kw103043",
-      "date": "2026-12-02",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3503136.html"
       ],
       "matchedQueries": [
         "Coquitlam 2br"
@@ -424,7 +371,7 @@
       "name": "Noble",
       "email": "rental@noblehomes.ca",
       "wechat": "",
-      "date": "2026-12-02",
+      "date": "2026-12-05",
       "available": "",
       "lease": "",
       "src": "vanpeople",
@@ -464,25 +411,25 @@
       "priceReturn": null
     },
     {
-      "id": "tel:7783228192",
+      "id": "tel:6043281662",
       "new": true,
-      "title": "本拿比二房一厅出租",
-      "price": 1900,
+      "title": "本那比南 全新 後巷屋 2房 1廁",
+      "price": 1950,
       "floor": "unknown",
       "floorLabel": "❓未注明",
-      "area": "本拿比",
-      "tel": "778-322-8192",
+      "area": "South Slope",
+      "tel": "604-328-1662",
       "tel2": "",
-      "name": "周先生",
-      "email": "290353471@qq.com",
+      "name": "陈生",
+      "email": "waiman7228@gmail.com",
       "wechat": "",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "available": "",
       "lease": "",
       "src": "vanpeople",
       "reposts": 1,
       "links": [
-        "https://c.vanpeople.com/zufang/item-3507701.html"
+        "https://c.vanpeople.com/zufang/item-3435917.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -502,7 +449,7 @@
       "name": "房东",
       "email": "",
       "wechat": "",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "available": "",
       "lease": "",
       "src": "vanpeople",
@@ -512,6 +459,35 @@
       ],
       "matchedQueries": [
         "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
+    {
+      "id": "tel:6043690773",
+      "new": false,
+      "title": "本拿比Edmonds平地1楼2房1卫",
+      "price": 1400,
+      "floor": "above",
+      "floorLabel": "✅地上",
+      "area": "本拿比",
+      "tel": "604-369-0773",
+      "tel2": "",
+      "name": "lilywang",
+      "email": "lilywangbcbeauty@gmail.com",
+      "wechat": "",
+      "date": "2026-12-02",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 2,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3518366.html",
+        "https://c.vanpeople.com/zufang/item-3511771.html",
+        "https://c.vanpeople.com/zufang/item-3509949.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br",
+        "Coquitlam 2br"
       ],
       "priceReturn": null
     },
@@ -535,6 +511,32 @@
       "reposts": 1,
       "links": [
         "https://c.vanpeople.com/zufang/item-3516479.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
+    {
+      "id": "tel:7788895306",
+      "new": false,
+      "title": "南本拿比獨立屋1樓2房單位出租",
+      "price": 1850,
+      "floor": "above",
+      "floorLabel": "✅地上",
+      "area": "本拿比",
+      "tel": "778-889-5306",
+      "tel2": "",
+      "name": "張生",
+      "email": "",
+      "wechat": "",
+      "date": "2026-12-02",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3485224.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -568,52 +570,25 @@
       "priceReturn": null
     },
     {
-      "id": "tel:7783873316",
+      "id": "tel:7788810559",
       "new": false,
-      "title": "北Bnurnaby，近SFU 二房或一房出租，地上独立出入",
-      "price": 2000,
-      "floor": "above",
-      "floorLabel": "✅地上",
-      "area": "Burnaby Heights",
-      "tel": "778-387-3316",
+      "title": "近METROTOWN独立屋两室两厅一卫",
+      "price": 1600,
+      "floor": "unknown",
+      "floorLabel": "❓未注明",
+      "area": "South Slope",
+      "tel": "778-881-0559",
       "tel2": "",
-      "name": "Zhang",
-      "email": "",
-      "wechat": "hakushu_jap",
-      "date": "2026-11-28",
+      "name": "henry",
+      "email": "13356670575@sina.com",
+      "wechat": "",
+      "date": "2026-12-02",
       "available": "",
       "lease": "",
       "src": "vanpeople",
       "reposts": 1,
       "links": [
-        "https://c.vanpeople.com/zufang/item-3517664.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br"
-      ],
-      "priceReturn": null
-    },
-    {
-      "id": "tel:2369654489",
-      "new": false,
-      "title": "北bby两室一厅独立出入（宠物友好）",
-      "price": 1550,
-      "floor": "unknown",
-      "floorLabel": "❓未注明",
-      "area": "本拿比",
-      "tel": "236-965-4489",
-      "tel2": "",
-      "name": "kevin",
-      "email": "",
-      "wechat": "yuyangp518",
-      "date": "2026-11-30",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 2,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3504367.html",
-        "https://c.vanpeople.com/zufang/item-3502301.html"
+        "https://c.vanpeople.com/zufang/item-3505124.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -647,6 +622,32 @@
       "priceReturn": null
     },
     {
+      "id": "tel:6042826209",
+      "new": false,
+      "title": "高贵林中心 平层2室1厅（带家具） 出租",
+      "price": 1600,
+      "floor": "unknown",
+      "floorLabel": "❓未注明",
+      "area": "Scott Creek",
+      "tel": "604-282-6209",
+      "tel2": "",
+      "name": "Wang",
+      "email": "kellywangke@hotmail.com",
+      "wechat": "kw103043",
+      "date": "2026-12-02",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3503136.html"
+      ],
+      "matchedQueries": [
+        "Coquitlam 2br"
+      ],
+      "priceReturn": null
+    },
+    {
       "id": "tel:7787797522",
       "new": false,
       "title": "北本那比2房1卫出租 (随时入住)",
@@ -666,6 +667,32 @@
       "reposts": 1,
       "links": [
         "https://c.vanpeople.com/zufang/item-3516837.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
+    {
+      "id": "tel:7783228192",
+      "new": false,
+      "title": "本拿比二房一厅出租",
+      "price": 1900,
+      "floor": "unknown",
+      "floorLabel": "❓未注明",
+      "area": "本拿比",
+      "tel": "778-322-8192",
+      "tel2": "",
+      "name": "周先生",
+      "email": "290353471@qq.com",
+      "wechat": "",
+      "date": "2026-12-02",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3507701.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
