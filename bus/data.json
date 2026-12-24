@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T19:39:10.345000+00:00",
+  "generatedAt": "2026-12-24T19:35:41.730620+00:00",
   "count": 17,
-  "newCount": 14,
+  "newCount": 12,
   "freshDays": 3,
   "droppedDirty": 0,
   "droppedIgnored": 0,
@@ -12,7 +12,7 @@
       "status": "ok",
       "successfulRuns": 2,
       "failedRuns": 0,
-      "count": 386,
+      "count": 385,
       "errors": null
     },
     "vansky": {
@@ -31,7 +31,7 @@
       "sourceStatus": {
         "vanpeople": {
           "status": "ok",
-          "count": 203
+          "count": 202
         },
         "vansky": {
           "status": "ok",
@@ -80,32 +80,6 @@
       ],
       "matchedQueries": [
         "Burnaby 2br"
-      ],
-      "priceReturn": null
-    },
-    {
-      "id": "tel:7788290758",
-      "new": true,
-      "title": "高贵林charles Best学区2房",
-      "price": 1650,
-      "floor": "above",
-      "floorLabel": "✅地上",
-      "area": "高贵林",
-      "tel": "778-829-0758",
-      "tel2": "",
-      "name": "Anthony",
-      "email": "atian2015@hotmail.com",
-      "wechat": "",
-      "date": "2026-12-20",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3507029.html"
-      ],
-      "matchedQueries": [
-        "Coquitlam 2br"
       ],
       "priceReturn": null
     },
@@ -162,32 +136,6 @@
       "priceReturn": null
     },
     {
-      "id": "tel:6047801628",
-      "new": true,
-      "title": "两房一厅出租",
-      "price": 1900,
-      "floor": "above",
-      "floorLabel": "✅地上",
-      "area": "本拿比",
-      "tel": "604-780-1628",
-      "tel2": "",
-      "name": "Bill Guo",
-      "email": "bill.guo43@gmail.com",
-      "wechat": "",
-      "date": "2026-12-21",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3520833.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br"
-      ],
-      "priceReturn": null
-    },
-    {
       "id": "tel:7788891758",
       "new": true,
       "title": "Metrotown独立屋平地二室一厅一卫全包",
@@ -200,12 +148,14 @@
       "name": "房东",
       "email": "hui295259@gmail.com",
       "wechat": "",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "available": "",
       "lease": "",
       "src": "vanpeople",
       "reposts": 14,
       "links": [
+        "https://c.vanpeople.com/zufang/item-3522618.html",
+        "https://c.vanpeople.com/zufang/item-3521343.html",
         "https://c.vanpeople.com/zufang/item-3522441.html",
         "https://c.vanpeople.com/zufang/item-3521129.html",
         "https://c.vanpeople.com/zufang/item-3522263.html",
@@ -217,9 +167,7 @@
         "https://c.vanpeople.com/zufang/item-3521764.html",
         "https://c.vanpeople.com/zufang/item-3520382.html",
         "https://c.vanpeople.com/zufang/item-3521553.html",
-        "https://c.vanpeople.com/zufang/item-3520211.html",
-        "https://c.vanpeople.com/zufang/item-3521343.html",
-        "https://c.vanpeople.com/zufang/item-3520009.html"
+        "https://c.vanpeople.com/zufang/item-3520211.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -428,6 +376,58 @@
       "reposts": 1,
       "links": [
         "https://c.vanpeople.com/zufang/item-3512860.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
+    {
+      "id": "tel:7788290758",
+      "new": false,
+      "title": "高贵林charles Best学区2房",
+      "price": 1650,
+      "floor": "above",
+      "floorLabel": "✅地上",
+      "area": "高贵林",
+      "tel": "778-829-0758",
+      "tel2": "",
+      "name": "Anthony",
+      "email": "atian2015@hotmail.com",
+      "wechat": "",
+      "date": "2026-12-20",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3507029.html"
+      ],
+      "matchedQueries": [
+        "Coquitlam 2br"
+      ],
+      "priceReturn": null
+    },
+    {
+      "id": "tel:6047801628",
+      "new": false,
+      "title": "两房一厅出租",
+      "price": 1900,
+      "floor": "above",
+      "floorLabel": "✅地上",
+      "area": "本拿比",
+      "tel": "604-780-1628",
+      "tel2": "",
+      "name": "Bill Guo",
+      "email": "bill.guo43@gmail.com",
+      "wechat": "",
+      "date": "2026-12-21",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3520833.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
