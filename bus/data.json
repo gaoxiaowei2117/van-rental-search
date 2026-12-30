@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:52:32.253776+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-30T20:19:34.735709+00:00",
+  "count": 16,
   "newCount": 12,
   "freshDays": 3,
   "droppedDirty": 0,
@@ -12,7 +12,7 @@
       "status": "ok",
       "successfulRuns": 2,
       "failedRuns": 0,
-      "count": 379,
+      "count": 378,
       "errors": null
     },
     "vansky": {
@@ -31,7 +31,7 @@
       "sourceStatus": {
         "vanpeople": {
           "status": "ok",
-          "count": 196
+          "count": 195
         },
         "vansky": {
           "status": "ok",
@@ -41,7 +41,7 @@
     },
     {
       "label": "Coquitlam 2br",
-      "count": 3,
+      "count": 2,
       "droppedDirty": 0,
       "sourceStatus": {
         "vanpeople": {
@@ -84,6 +84,33 @@
       "priceReturn": null
     },
     {
+      "id": "tel:7786836689",
+      "new": true,
+      "title": "独立屋2房1厅｜近Royal Oak｜平地一层 独立出入",
+      "price": 1800,
+      "floor": "above",
+      "floorLabel": "✅地上",
+      "area": "本拿比",
+      "tel": "778-683-6689",
+      "tel2": "",
+      "name": "Simon",
+      "email": "",
+      "wechat": "",
+      "date": "2026-12-30",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 2,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3515704.html",
+        "https://c.vanpeople.com/zufang/item-3515274.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
+    {
       "id": "tel:7788891758",
       "new": true,
       "title": "Metrotown独立屋平地二室一厅一卫全包",
@@ -96,12 +123,14 @@
       "name": "房东",
       "email": "hui295259@gmail.com",
       "wechat": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "available": "",
       "lease": "",
       "src": "vanpeople",
       "reposts": 14,
       "links": [
+        "https://c.vanpeople.com/zufang/item-3523475.html",
+        "https://c.vanpeople.com/zufang/item-3522441.html",
         "https://c.vanpeople.com/zufang/item-3523290.html",
         "https://c.vanpeople.com/zufang/item-3522263.html",
         "https://c.vanpeople.com/zufang/item-3523105.html",
@@ -113,9 +142,7 @@
         "https://c.vanpeople.com/zufang/item-3522730.html",
         "https://c.vanpeople.com/zufang/item-3521553.html",
         "https://c.vanpeople.com/zufang/item-3522618.html",
-        "https://c.vanpeople.com/zufang/item-3521343.html",
-        "https://c.vanpeople.com/zufang/item-3522441.html",
-        "https://c.vanpeople.com/zufang/item-3521129.html"
+        "https://c.vanpeople.com/zufang/item-3521343.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -305,25 +332,25 @@
       "priceReturn": null
     },
     {
-      "id": "tel:6043281662",
+      "id": "tel:2365134849",
       "new": true,
-      "title": "本那比南 全新 後巷屋 2房 1廁",
-      "price": 1950,
+      "title": "大温中心北本拿比核心区近 Holdom 天车站独立屋二楼新装二房一厅",
+      "price": 2000,
       "floor": "unknown",
       "floorLabel": "❓未注明",
-      "area": "South Slope",
-      "tel": "604-328-1662",
+      "area": "本拿比",
+      "tel": "236-513-4849",
       "tel2": "",
-      "name": "陈生",
-      "email": "waiman7228@gmail.com",
+      "name": "房东",
+      "email": "",
       "wechat": "",
-      "date": "2026-12-27",
+      "date": "2026-12-30",
       "available": "",
       "lease": "",
       "src": "vanpeople",
       "reposts": 1,
       "links": [
-        "https://c.vanpeople.com/zufang/item-3435917.html"
+        "https://c.vanpeople.com/zufang/item-3509038.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -350,32 +377,6 @@
       "reposts": 1,
       "links": [
         "https://c.vanpeople.com/zufang/item-3512860.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br"
-      ],
-      "priceReturn": null
-    },
-    {
-      "id": "tel:2365134849",
-      "new": true,
-      "title": "大温中心北本拿比核心区近 Holdom 天车站独立屋二楼新装二房一厅",
-      "price": 2000,
-      "floor": "unknown",
-      "floorLabel": "❓未注明",
-      "area": "本拿比",
-      "tel": "236-513-4849",
-      "tel2": "",
-      "name": "房东",
-      "email": "",
-      "wechat": "",
-      "date": "2026-12-29",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3509038.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -435,32 +436,6 @@
       "priceReturn": null
     },
     {
-      "id": "tel:2363383423",
-      "new": false,
-      "title": "本拿比近Royal oak天车站安静内街地上屋2室1厅独立出入",
-      "price": 2000,
-      "floor": "above",
-      "floorLabel": "✅地上",
-      "area": "Metrotown",
-      "tel": "236-338-3423",
-      "tel2": "",
-      "name": "屈太",
-      "email": "",
-      "wechat": "",
-      "date": "2026-12-23",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3513757.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br"
-      ],
-      "priceReturn": null
-    },
-    {
       "id": "tel:7788616008",
       "new": false,
       "title": "北bby近sfu，bcit，2室2卫一厅",
@@ -487,28 +462,28 @@
       "priceReturn": null
     },
     {
-      "id": "tel:7788853459",
+      "id": "tel:6043281662",
       "new": false,
-      "title": "Coquitlam 高贵林｜2026年全新装修两房一卫｜独立出入｜$1,800/月",
-      "price": 1800,
+      "title": "本那比南 全新 後巷屋 2房 1廁",
+      "price": 1950,
       "floor": "unknown",
       "floorLabel": "❓未注明",
-      "area": "高贵林",
-      "tel": "778-885-3459",
+      "area": "South Slope",
+      "tel": "604-328-1662",
       "tel2": "",
-      "name": "Eric",
-      "email": "",
+      "name": "陈生",
+      "email": "waiman7228@gmail.com",
       "wechat": "",
-      "date": "2026-12-23",
+      "date": "2026-12-27",
       "available": "",
       "lease": "",
       "src": "vanpeople",
       "reposts": 1,
       "links": [
-        "https://c.vanpeople.com/zufang/item-3520639.html"
+        "https://c.vanpeople.com/zufang/item-3435917.html"
       ],
       "matchedQueries": [
-        "Coquitlam 2br"
+        "Burnaby 2br"
       ],
       "priceReturn": null
     }
