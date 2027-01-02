@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T20:55:58.712657+00:00",
-  "count": 19,
-  "newCount": 9,
+  "generatedAt": "2027-01-02T19:00:12.426774+00:00",
+  "count": 20,
+  "newCount": 12,
   "freshDays": 3,
   "droppedDirty": 0,
   "droppedIgnored": 0,
@@ -12,7 +12,7 @@
       "status": "ok",
       "successfulRuns": 2,
       "failedRuns": 0,
-      "count": 379,
+      "count": 380,
       "errors": null
     },
     "vansky": {
@@ -31,7 +31,7 @@
       "sourceStatus": {
         "vanpeople": {
           "status": "ok",
-          "count": 195
+          "count": 196
         },
         "vansky": {
           "status": "ok",
@@ -41,7 +41,7 @@
     },
     {
       "label": "Coquitlam 2br",
-      "count": 3,
+      "count": 4,
       "droppedDirty": 0,
       "sourceStatus": {
         "vanpeople": {
@@ -57,6 +57,32 @@
   ],
   "errors": null,
   "items": [
+    {
+      "id": "tel:7788856104",
+      "new": true,
+      "title": "Metrotown地面两房｜近天车大统华｜$1795全包",
+      "price": 1795,
+      "floor": "above",
+      "floorLabel": "✅地上",
+      "area": "Metrotown",
+      "tel": "778-885-6104",
+      "tel2": "",
+      "name": "Donald",
+      "email": "call88560@gmail.com",
+      "wechat": "donaldma",
+      "date": "2027-01-02",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3522851.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
     {
       "id": "tel:6045628763",
       "new": true,
@@ -84,17 +110,17 @@
       "priceReturn": null
     },
     {
-      "id": "tel:2363383423",
+      "id": "tel:6045371669",
       "new": true,
-      "title": "本拿比近Royal oak天车站安静内街地上屋2室1厅独立出入",
-      "price": 2000,
+      "title": "近Metrotown平地2房单位",
+      "price": 1990,
       "floor": "above",
       "floorLabel": "✅地上",
       "area": "Metrotown",
-      "tel": "236-338-3423",
+      "tel": "604-537-1669",
       "tel2": "",
-      "name": "屈太",
-      "email": "",
+      "name": "Linda",
+      "email": "lindaxiang@gmail.com",
       "wechat": "",
       "date": "2027-01-01",
       "available": "",
@@ -102,7 +128,7 @@
       "src": "vanpeople",
       "reposts": 1,
       "links": [
-        "https://c.vanpeople.com/zufang/item-3513757.html"
+        "https://c.vanpeople.com/zufang/item-3517377.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -122,12 +148,14 @@
       "name": "房东",
       "email": "hui295259@gmail.com",
       "wechat": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "available": "",
       "lease": "",
       "src": "vanpeople",
       "reposts": 14,
       "links": [
+        "https://c.vanpeople.com/zufang/item-3524031.html",
+        "https://c.vanpeople.com/zufang/item-3522833.html",
         "https://c.vanpeople.com/zufang/item-3523800.html",
         "https://c.vanpeople.com/zufang/item-3522730.html",
         "https://c.vanpeople.com/zufang/item-3523658.html",
@@ -139,9 +167,33 @@
         "https://c.vanpeople.com/zufang/item-3523105.html",
         "https://c.vanpeople.com/zufang/item-3522088.html",
         "https://c.vanpeople.com/zufang/item-3522977.html",
-        "https://c.vanpeople.com/zufang/item-3521931.html",
-        "https://c.vanpeople.com/zufang/item-3522833.html",
-        "https://c.vanpeople.com/zufang/item-3521764.html"
+        "https://c.vanpeople.com/zufang/item-3521931.html"
+      ],
+      "matchedQueries": [
+        "Burnaby 2br"
+      ],
+      "priceReturn": null
+    },
+    {
+      "id": "tel:2363383423",
+      "new": true,
+      "title": "本拿比近Royal oak天车站安静内街地上屋2室1厅独立出入",
+      "price": 2000,
+      "floor": "above",
+      "floorLabel": "✅地上",
+      "area": "Metrotown",
+      "tel": "236-338-3423",
+      "tel2": "",
+      "name": "屈太",
+      "email": "",
+      "wechat": "",
+      "date": "2027-01-01",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3513757.html"
       ],
       "matchedQueries": [
         "Burnaby 2br"
@@ -227,6 +279,32 @@
       "priceReturn": null
     },
     {
+      "id": "tel:7788853459",
+      "new": true,
+      "title": "Coquitlam 高贵林｜2026年全新装修两房一卫｜独立出入｜$1,800/月",
+      "price": 1800,
+      "floor": "unknown",
+      "floorLabel": "❓未注明",
+      "area": "高贵林",
+      "tel": "778-885-3459",
+      "tel2": "",
+      "name": "Eric",
+      "email": "",
+      "wechat": "",
+      "date": "2027-01-01",
+      "available": "",
+      "lease": "",
+      "src": "vanpeople",
+      "reposts": 1,
+      "links": [
+        "https://c.vanpeople.com/zufang/item-3520639.html"
+      ],
+      "matchedQueries": [
+        "Coquitlam 2br"
+      ],
+      "priceReturn": null
+    },
+    {
       "id": "tel:7788348858",
       "new": true,
       "title": "本拿比metrotown区域明亮2B1B套间出租，独立出入，安静内街",
@@ -291,7 +369,7 @@
       "name": "房东",
       "email": "",
       "wechat": "",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "available": "",
       "lease": "",
       "src": "vanpeople",
@@ -327,58 +405,6 @@
       ],
       "matchedQueries": [
         "Coquitlam 2br"
-      ],
-      "priceReturn": null
-    },
-    {
-      "id": "tel:7788856104",
-      "new": false,
-      "title": "Metrotown地面两房｜近天车大统华｜$1795全包",
-      "price": 1795,
-      "floor": "above",
-      "floorLabel": "✅地上",
-      "area": "Metrotown",
-      "tel": "778-885-6104",
-      "tel2": "",
-      "name": "Donald",
-      "email": "call88560@gmail.com",
-      "wechat": "donaldma",
-      "date": "2026-12-26",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-3522851.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br"
-      ],
-      "priceReturn": null
-    },
-    {
-      "id": "tel:7788616008",
-      "new": false,
-      "title": "北bby近sfu，bcit，2室2卫一厅",
-      "price": 1450,
-      "floor": "unknown",
-      "floorLabel": "❓未注明",
-      "area": "Burnaby Heights",
-      "tel": "778-861-6008",
-      "tel2": "",
-      "name": "房东",
-      "email": "",
-      "wechat": "",
-      "date": "2026-12-26",
-      "available": "",
-      "lease": "",
-      "src": "vanpeople",
-      "reposts": 1,
-      "links": [
-        "https://c.vanpeople.com/zufang/item-2594278.html"
-      ],
-      "matchedQueries": [
-        "Burnaby 2br"
       ],
       "priceReturn": null
     },
